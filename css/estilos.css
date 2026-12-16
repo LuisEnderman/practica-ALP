@@ -1,0 +1,516 @@
+/*
+  HOJA DE ESTILOS EXTERNA COMPARTIDA - ExpoTech IUJO 2026
+  ESTUDIANTE A: Reset, variables de color, header, nav, hero, tarjetas (Grid) y tabla.
+  ESTUDIANTE B: Estilos de formulario, estados :hover/:focus y media queries responsivas.
+*/
+
+/* ================= RESET Y VARIABLES (ESTUDIANTE A) ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primario: #1e1b4b;
+  /* Índigo oscuro institucional */
+  --color-secundario: #6d28d9;
+  /* Púrpura tecnológico */
+  --color-acento: #8b5cf6;
+  /* Púrpura claro para hover */
+  --fondo-neutro: #f8fafc;
+  /* Gris muy claro */
+  --blanco: #ffffff;
+  --texto-principal: #1e293b;
+  --texto-secundario: #475569;
+  --borde-suave: #e2e8f0;
+  --sombra-card: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  background-color: var(--fondo-neutro);
+  color: var(--texto-principal);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* ================= HEADER Y NAVEGACIÓN (ESTUDIANTE A) ================= */
+.cabecera {
+  background-color: var(--color-primario);
+  color: var(--blanco);
+  padding: 1rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.contenedor-header {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+  background-color: var(--blanco);
+  padding: 4px;
+}
+
+.titulo-sitio {
+  font-size: 1.35rem;
+  font-weight: 700;
+  display: block;
+  line-height: 1.2;
+}
+
+.subtitulo-sitio {
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+
+.navegacion ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.navegacion a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.navegacion a:hover,
+.navegacion a.activo {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.navegacion a.btn-nav {
+  background-color: var(--color-secundario);
+  font-weight: 600;
+}
+
+.navegacion a.btn-nav:hover {
+  background-color: var(--color-acento);
+}
+
+/* ================= SECCIÓN HERO (ESTUDIANTE A) ================= */
+.hero {
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+  color: var(--blanco);
+  padding: 4rem 0;
+}
+
+.hero-contenido {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.hero-texto {
+  flex: 1;
+}
+
+.hero-texto h1 {
+  font-size: 2.3rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.hero-texto p {
+  color: #e2e8f0;
+  margin-bottom: 1.75rem;
+  font-size: 1.05rem;
+}
+
+.hero-imagen {
+  flex: 1;
+}
+
+.hero-imagen img {
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Botones Generales */
+.btn-primario {
+  display: inline-block;
+  background-color: var(--color-secundario);
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.85rem 1.6rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.btn-primario:hover {
+  background-color: var(--color-acento);
+  transform: translateY(-2px);
+}
+
+/* ================= TALLERES - CSS GRID (ESTUDIANTE A) ================= */
+.seccion-talleres {
+  padding: 4rem 0;
+}
+
+.seccion-talleres h2,
+.seccion-cronograma h2,
+.contenedor-form h1 {
+  text-align: center;
+  font-size: 1.9rem;
+  color: var(--color-primario);
+  margin-bottom: 0.5rem;
+}
+
+.descripcion-seccion {
+  text-align: center;
+  color: var(--texto-secundario);
+  margin-bottom: 2.5rem;
+}
+
+.grid-talleres {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.tarjeta-taller {
+  background-color: var(--blanco);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--borde-suave);
+  box-shadow: var(--sombra-card);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-taller:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+}
+
+.tarjeta-taller img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.tarjeta-cuerpo {
+  padding: 1.35rem;
+  flex: 1;
+}
+
+.tarjeta-cuerpo h3 {
+  color: var(--color-primario);
+  margin-bottom: 0.65rem;
+  font-size: 1.2rem;
+}
+
+.meta-taller {
+  font-size: 0.88rem;
+  color: var(--color-secundario);
+  margin-bottom: 0.35rem;
+}
+
+.tarjeta-cuerpo p:last-child {
+  margin-top: 0.75rem;
+  color: var(--texto-secundario);
+  font-size: 0.95rem;
+}
+
+/* ================= TABLA DE CRONOGRAMA (ESTUDIANTE A) ================= */
+.seccion-cronograma {
+  padding: 3.5rem 0 4.5rem;
+  background-color: var(--blanco);
+  border-top: 1px solid var(--borde-suave);
+}
+
+.tabla-responsiva {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: var(--sombra-card);
+  border: 1px solid var(--borde-suave);
+}
+
+.tabla-agenda {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  background-color: var(--blanco);
+}
+
+.tabla-agenda thead {
+  background-color: var(--color-primario);
+  color: var(--blanco);
+}
+
+.tabla-agenda th,
+.tabla-agenda td {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--borde-suave);
+}
+
+.tabla-agenda tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+.tabla-agenda tbody tr:hover {
+  background-color: #ede9fe;
+}
+
+/* ================= FORMULARIO DE INSCRIPCIÓN (ESTUDIANTE B) ================= */
+.seccion-formulario {
+  padding: 3.5rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.contenedor-form {
+  width: 100%;
+  max-width: 720px;
+  background-color: var(--blanco);
+  padding: 2.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--borde-suave);
+  box-shadow: var(--sombra-card);
+}
+
+.formulario-registro fieldset {
+  border: 1px solid var(--borde-suave);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.formulario-registro legend {
+  font-weight: 700;
+  color: var(--color-secundario);
+  padding: 0 0.6rem;
+  font-size: 1.05rem;
+}
+
+.campo-grupo {
+  margin-bottom: 1.15rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.fila-doble {
+  display: flex;
+  gap: 1rem;
+}
+
+.fila-doble .campo-grupo {
+  flex: 1;
+}
+
+.campo-grupo label,
+.etiqueta-grupo {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  font-size: 0.94rem;
+  color: var(--texto-principal);
+}
+
+.campo-grupo input[type="text"],
+.campo-grupo input[type="email"],
+.campo-grupo input[type="tel"],
+.campo-grupo select,
+.campo-grupo textarea {
+  padding: 0.72rem 0.9rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Estado :focus solicitado */
+.campo-grupo input:focus,
+.campo-grupo select:focus,
+.campo-grupo textarea:focus {
+  outline: none;
+  border-color: var(--color-secundario);
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.18);
+}
+
+.opciones-radio {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.25rem;
+}
+
+.label-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 400 !important;
+  cursor: pointer;
+}
+
+.checkbox-grupo {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.acciones-form {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.btn-secundario {
+  background-color: #e2e8f0;
+  color: var(--texto-principal);
+  font-weight: 600;
+  padding: 0.85rem 1.4rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-secundario:hover {
+  background-color: #cbd5e1;
+}
+
+/* ================= PIE DE PÁGINA (ESTUDIANTE A) ================= */
+.pie-pagina {
+  background-color: var(--color-primario);
+  color: #cbd5e1;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+.contenedor-footer {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-info strong {
+  color: var(--blanco);
+  font-size: 1.05rem;
+}
+
+.footer-autores {
+  text-align: right;
+}
+
+.footer-autores strong {
+  color: var(--blanco);
+}
+
+/* ================= MEDIA QUERIES RESPONSIVAS (ESTUDIANTE B) ================= */
+@media (max-width: 768px) {
+  .contenedor-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .marca {
+    flex-direction: column;
+  }
+
+  .navegacion ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+
+  .hero-contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-texto h1 {
+    font-size: 1.8rem;
+  }
+
+  .grid-talleres {
+    grid-template-columns: 1fr;
+  }
+
+  .contenedor-form {
+    padding: 1.5rem;
+  }
+
+  .fila-doble {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .acciones-form {
+    flex-direction: column;
+  }
+
+  .acciones-form button {
+    width: 100%;
+  }
+
+  .contenedor-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-autores {
+    text-align: center;
+  }
+}

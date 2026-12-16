@@ -1,0 +1,147 @@
+<!--
+  PROYECTO: ExpoTech IUJO 2026 - Formulario de Inscripción
+  ASIGNATURA: Algorítmica y Programación II (ALP-365) | Lapso: 3-2026
+  RESPONSABLE HTML5/CSS3 (Estudiante B): [Nombre y Apellido Compañero - C.I. XX.XXX.XXX]
+  SECCIÓN: [A o B]
+-->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripción | ExpoTech IUJO 2026</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+  <!-- Encabezado Institucional (Idéntico al index con rutas relativas ajustadas) -->
+  <header class="cabecera">
+    <div class="contenedor-header">
+      <div class="marca">
+        <img src="../img/logo_evento.png" alt="Logotipo ExpoTech IUJO 2026" class="logo">
+        <div>
+          <span class="titulo-sitio">ExpoTech IUJO 2026</span>
+          <p class="subtitulo-sitio">Jornada Académica de Innovación y Tecnología</p>
+        </div>
+      </div>
+
+      <nav class="navegacion" aria-label="Menú principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#talleres">Talleres</a></li>
+          <li><a href="../index.html#cronograma">Cronograma</a></li>
+          <li><a href="../html/registro.html" class="activo btn-nav">Inscripción</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion-formulario">
+    <div class="contenedor-form">
+      <h1>Registro de Participantes</h1>
+      <p class="descripcion-seccion">Completa tus datos para asegurar tu lugar en los talleres y recibir tu certificado.
+      </p>
+
+      <form action="#" method="post" class="formulario-registro">
+
+        <!-- Grupo 1: Datos Personales -->
+        <fieldset>
+          <legend>Datos Personales y de Contacto</legend>
+
+          <div class="campo-grupo">
+            <label for="nombres">Nombres y Apellidos *</label>
+            <input type="text" id="nombres" name="nombres" placeholder="Ej. Luis David Rodríguez" minlength="5"
+              required>
+          </div>
+
+          <div class="fila-doble">
+            <div class="campo-grupo">
+              <label for="cedula">Cédula de Identidad *</label>
+              <input type="text" id="cedula" name="cedula" placeholder="Ej. V-31123456 o 31123456"
+                pattern="^[VEve]-?\d{6,9}$|^\d{6,9}$"
+                title="Ingrese un número de cédula válido (ej. V-31123456 o 31123456)" required>
+            </div>
+
+            <div class="campo-grupo">
+              <label for="telefono">Teléfono de Contacto *</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="Ej. 0414-1234567"
+                pattern="^04(12|14|16|24|26)-?\d{7}$" title="Formato esperado: 0414-1234567" required>
+            </div>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="correo">Correo Electrónico *</label>
+            <input type="email" id="correo" name="correo" placeholder="estudiante@iujo.edu.ve" required>
+          </div>
+        </fieldset>
+
+        <!-- Grupo 2: Preferencias Académicas y Modalidad -->
+        <fieldset>
+          <legend>Selección Académica y Turno</legend>
+
+          <div class="campo-grupo">
+            <label for="taller">Taller o Ponencia de Interés *</label>
+            <select id="taller" name="taller" required>
+              <option value="" disabled selected>-- Seleccione un taller --</option>
+              <option value="frontend">Desarrollo Front-End Moderno (HTML5 / CSS3)</option>
+              <option value="backend">Bases de Datos y Arquitectura Backend</option>
+              <option value="robotica">Robótica e Inteligencia Artificial Aplicada</option>
+              <option value="full">Jornada Completa (Todos los talleres)</option>
+            </select>
+          </div>
+
+          <div class="campo-grupo">
+            <span class="etiqueta-grupo">Turno de Asistencia Preferido *</span>
+            <div class="opciones-radio">
+              <label class="label-inline">
+                <input type="radio" name="turno" value="manana" required> Turno Mañana (08:00 AM - 12:00 PM)
+              </label>
+              <label class="label-inline">
+                <input type="radio" name="turno" value="tarde"> Turno Tarde (01:30 PM - 04:00 PM)
+              </label>
+            </div>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="observaciones">Observaciones o Requerimientos Especiales (Opcional)</label>
+            <textarea id="observaciones" name="observaciones" rows="4"
+              placeholder="Indica si llevarás equipo portátil propio o tienes alguna consulta adicional..."></textarea>
+          </div>
+
+          <div class="campo-grupo checkbox-grupo">
+            <label class="label-inline">
+              <input type="checkbox" id="normas" name="normas" required>
+              Acepto las normas de convivencia y el reglamento de uso de laboratorios del IUJO Barquisimeto. *
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Botones de Acción -->
+        <div class="acciones-form">
+          <button type="submit" class="btn-primario">Completar Inscripción</button>
+          <button type="reset" class="btn-secundario">Limpiar Formulario</button>
+        </div>
+
+      </form>
+    </div>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="pie-pagina">
+    <div class="contenedor-footer">
+      <div class="footer-info">
+        <strong>ExpoTech IUJO 2026</strong>
+        <p>Instituto Universitario Jesús Obrero - Extensión Barquisimeto</p>
+      </div>
+      <div class="footer-autores">
+        <p><strong>Desarrollado por:</strong> [Nombre Completo Integrante A] y [Nombre Completo Integrante B]</p>
+        <p>TSU en Informática | Sección: [A / B] | Lapso 3-2026</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

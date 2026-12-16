@@ -1,0 +1,182 @@
+<!--
+  PROYECTO: ExpoTech IUJO 2026 - Página Principal
+  ASIGNATURA: Algorítmica y Programación II (ALP-365) | Lapso: 3-2026
+  RESPONSABLE HTML5/CSS3 (Estudiante A): [Tu Nombre y Apellido - C.I. XX.XXX.XXX]
+  SECCIÓN: [A o B]
+-->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpoTech IUJO 2026 | Innovación y Desarrollo Web</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+  <!-- Encabezado Institucional y Navegación -->
+  <header class="cabecera">
+    <div class="contenedor-header">
+      <div class="marca">
+        <img src="img/logo_evento.png" alt="Logotipo ExpoTech IUJO 2026" class="logo">
+        <div>
+          <span class="titulo-sitio">ExpoTech IUJO 2026</span>
+          <p class="subtitulo-sitio">Jornada Académica de Innovación y Tecnología</p>
+        </div>
+      </div>
+
+      <nav class="navegacion" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html" class="activo">Inicio</a></li>
+          <li><a href="#talleres">Talleres</a></li>
+          <li><a href="#cronograma">Cronograma</a></li>
+          <li><a href="registro.html" class="btn-nav">Inscripción</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección Hero / Bienvenida -->
+    <section class="hero">
+      <div class="hero-contenido">
+        <div class="hero-texto">
+          <h1>Impulsando el Futuro Digital desde el IUJO Barquisimeto</h1>
+          <p>
+            Únete a la jornada tecnológica más esperada del lapso 3-2026. Conferencias magistrales,
+            talleres prácticos de desarrollo web moderno, arquitectura de datos e inteligencia artificial
+            dirigidos a estudiantes y entusiastas de la informática.
+          </p>
+          <a href="registro.html" class="btn-primario">Reservar mi cupo ahora</a>
+        </div>
+        <div class="hero-imagen">
+          <img src="img/hero_expotech.jpg" alt="Estudiantes participando en ExpoTech IUJO">
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Talleres / Ponencias -->
+    <section id="talleres" class="seccion-talleres">
+      <div class="contenedor">
+        <h2>Talleres y Ponencias Principales</h2>
+        <p class="descripcion-seccion">Explora las áreas temáticas diseñadas para potenciar tu perfil profesional.</p>
+
+        <div class="grid-talleres">
+          <!-- Tarjeta 1 -->
+          <article class="tarjeta-taller">
+            <img src="img/taller1.jpg" alt="Desarrollo Front-End Moderno">
+            <div class="tarjeta-cuerpo">
+              <h3>Desarrollo Front-End Moderno</h3>
+              <p class="meta-taller"><strong>Ponente:</strong> Ing. Héctor Mendoza</p>
+              <p class="meta-taller"><strong>Horario:</strong> 08:30 AM - 10:00 AM</p>
+              <p>
+                Domina la arquitectura semántica en HTML5, maquetación adaptable con CSS Grid y Flexbox,
+                y mejores prácticas de accesibilidad web.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="tarjeta-taller">
+            <img src="img/taller2.jpg" alt="Bases de Datos y Backend">
+            <div class="tarjeta-cuerpo">
+              <h3>Bases de Datos y Arquitectura Backend</h3>
+              <p class="meta-taller"><strong>Ponente:</strong> Lic. María Fernanda Gil</p>
+              <p class="meta-taller"><strong>Horario:</strong> 10:15 AM - 11:45 AM</p>
+              <p>
+                Diseño de esquemas relacionales escalables, optimización de consultas SQL y seguridad
+                en APIs RESTful para aplicaciones empresariales.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="tarjeta-taller">
+            <img src="img/taller3.jpg" alt="Robótica e Inteligencia Artificial">
+            <div class="tarjeta-cuerpo">
+              <h3>Robótica e Inteligencia Artificial Aplicada</h3>
+              <p class="meta-taller"><strong>Ponente:</strong> Ing. Carlos Alberto Pérez</p>
+              <p class="meta-taller"><strong>Horario:</strong> 01:30 PM - 03:00 PM</p>
+              <p>
+                Integración de microcontroladores, visión artificial y flujos de trabajo asistidos
+                por modelos de lenguaje para automatización industrial.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Cronograma -->
+    <section id="cronograma" class="seccion-cronograma">
+      <div class="contenedor">
+        <h2>Cronograma Oficial de Actividades</h2>
+        <p class="descripcion-seccion">Distribución horaria de ponencias y laboratorios prácticos.</p>
+
+        <div class="tabla-responsiva">
+          <table class="tabla-agenda">
+            <thead>
+              <tr>
+                <th>Hora</th>
+                <th>Actividad</th>
+                <th>Ponente</th>
+                <th>Aula / Laboratorio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>08:00 AM - 08:30 AM</td>
+                <td>Acreditación y Apertura Institucional</td>
+                <td>Coordinación TSU Informática</td>
+                <td>Auditorio Principal</td>
+              </tr>
+              <tr>
+                <td>08:30 AM - 10:00 AM</td>
+                <td>Taller: Desarrollo Front-End Moderno</td>
+                <td>Ing. Héctor Mendoza</td>
+                <td>Laboratorio de Computación 1</td>
+              </tr>
+              <tr>
+                <td>10:15 AM - 11:45 AM</td>
+                <td>Ponencia: Bases de Datos y Backend</td>
+                <td>Lic. María Fernanda Gil</td>
+                <td>Laboratorio de Computación 2</td>
+              </tr>
+              <tr>
+                <td>01:30 PM - 03:00 PM</td>
+                <td>Taller: Robótica e IA Aplicada</td>
+                <td>Ing. Carlos Alberto Pérez</td>
+                <td>Laboratorio de Electrónica</td>
+              </tr>
+              <tr>
+                <td>03:15 PM - 04:00 PM</td>
+                <td>Cierre y Entrega de Certificados Digitales</td>
+                <td>Comité Organizador</td>
+                <td>Auditorio Principal</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="pie-pagina">
+    <div class="contenedor-footer">
+      <div class="footer-info">
+        <strong>ExpoTech IUJO 2026</strong>
+        <p>Instituto Universitario Jesús Obrero - Extensión Barquisimeto</p>
+      </div>
+      <div class="footer-autores">
+        <p><strong>Desarrollado por:</strong> [Nombre Completo Integrante A] y [Nombre Completo Integrante B]</p>
+        <p>TSU en Informática | Sección: [A / B] | Lapso 3-2026</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
