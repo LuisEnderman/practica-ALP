@@ -1,10 +1,10 @@
 /*
   HOJA DE ESTILOS EXTERNA COMPARTIDA - ExpoTech IUJO 2026
-  ESTUDIANTE A: Reset, variables de color, header, nav, hero, tarjetas (Grid) y tabla.
-  ESTUDIANTE B: Estilos de formulario, estados :hover/:focus y media queries responsivas.
+  Deibislin Perez: Reset, variables de color, header, nav, hero, tarjetas (Grid) y tabla.
+  Luis Rodriguez: Estilos de formulario, estados :hover/:focus y media queries responsivas.
 */
 
-/* ================= RESET Y VARIABLES (ESTUDIANTE A) ================= */
+/* ================= RESET Y VARIABLES (Deibislin Perez) ================= */
 * {
   margin: 0;
   padding: 0;
@@ -12,19 +12,21 @@
 }
 
 :root {
-  --color-primario: #1e1b4b;
-  /* Índigo oscuro institucional */
-  --color-secundario: #6d28d9;
-  /* Púrpura tecnológico */
-  --color-acento: #8b5cf6;
-  /* Púrpura claro para hover */
-  --fondo-neutro: #f8fafc;
+  --color-primario: #0f2a4a;
+  /* Azul marino institucional */
+  --color-azul-medio: #1d4e89;
+  /* Azul académico complementario */
+  --color-secundario: #c81e2b;
+  /* Rojo institucional (Fe y Alegría / IUJO) */
+  --color-acento: #a31621;
+  /* Rojo carmesí oscuro para hover */
+  --fondo-neutro: #f4f6f9;
   /* Gris muy claro */
   --blanco: #ffffff;
-  --texto-principal: #1e293b;
-  --texto-secundario: #475569;
-  --borde-suave: #e2e8f0;
-  --sombra-card: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --texto-principal: #1b263b;
+  --texto-secundario: #4a5568;
+  --borde-suave: #d9e2ec;
+  --sombra-card: 0 4px 12px rgba(15, 42, 74, 0.08);
 }
 
 html {
@@ -56,7 +58,7 @@ img {
   margin: 0 auto;
 }
 
-/* ================= HEADER Y NAVEGACIÓN (ESTUDIANTE A) ================= */
+/* ================= HEADER Y NAVEGACIÓN (Deibislin Perez) ================= */
 .cabecera {
   background-color: var(--color-primario);
   color: var(--blanco);
@@ -84,12 +86,9 @@ img {
 }
 
 .logo {
-  width: 48px;
-  height: 48px;
+  width: 50px;
+  height: 50px;
   object-fit: contain;
-  border-radius: 8px;
-  background-color: var(--blanco);
-  padding: 4px;
 }
 
 .titulo-sitio {
@@ -134,9 +133,9 @@ img {
   background-color: var(--color-acento);
 }
 
-/* ================= SECCIÓN HERO (ESTUDIANTE A) ================= */
+/* ================= SECCIÓN HERO (Deibislin Perez) ================= */
 .hero {
-  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-azul-medio) 100%);
   color: var(--blanco);
   padding: 4rem 0;
 }
@@ -197,7 +196,7 @@ img {
   transform: translateY(-2px);
 }
 
-/* ================= TALLERES - CSS GRID (ESTUDIANTE A) ================= */
+/* ================= TALLERES - CSS GRID (Deibislin Perez) ================= */
 .seccion-talleres {
   padding: 4rem 0;
 }
@@ -268,7 +267,7 @@ img {
   font-size: 0.95rem;
 }
 
-/* ================= TABLA DE CRONOGRAMA (ESTUDIANTE A) ================= */
+/* ================= TABLA DE CRONOGRAMA (Deibislin Perez) ================= */
 .seccion-cronograma {
   padding: 3.5rem 0 4.5rem;
   background-color: var(--blanco);
@@ -305,10 +304,10 @@ img {
 }
 
 .tabla-agenda tbody tr:hover {
-  background-color: #ede9fe;
+  background-color: #e6f0fa;
 }
 
-/* ================= FORMULARIO DE INSCRIPCIÓN (ESTUDIANTE B) ================= */
+/* ================= FORMULARIO DE INSCRIPCIÓN (Luis Rodriguez) ================= */
 .seccion-formulario {
   padding: 3.5rem 1rem;
   display: flex;
@@ -380,8 +379,8 @@ img {
 .campo-grupo select:focus,
 .campo-grupo textarea:focus {
   outline: none;
-  border-color: var(--color-secundario);
-  box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.18);
+  border-color: var(--color-azul-medio);
+  box-shadow: 0 0 0 3px rgba(29, 78, 137, 0.18);
 }
 
 .opciones-radio {
@@ -426,7 +425,7 @@ img {
   background-color: #cbd5e1;
 }
 
-/* ================= PIE DE PÁGINA (ESTUDIANTE A) ================= */
+/* ================= PIE DE PÁGINA (Deibislin Perez) ================= */
 .pie-pagina {
   background-color: var(--color-primario);
   color: #cbd5e1;
@@ -458,7 +457,7 @@ img {
   color: var(--blanco);
 }
 
-/* ================= MEDIA QUERIES RESPONSIVAS (ESTUDIANTE B) ================= */
+/* ================= MEDIA QUERIES RESPONSIVAS (Luis Rodriguez) ================= */
 @media (max-width: 768px) {
   .contenedor-header {
     flex-direction: column;
